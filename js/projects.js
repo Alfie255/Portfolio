@@ -2,7 +2,7 @@ const PROJECTS = [
   {
     title: "Portfolio Website",
     description:
-      "This site — a hand-built static portfolio served over HTTPS from AWS S3 via CloudFront, with the entire infrastructure defined in Terraform.",
+      "This site — a hand-built static portfolio, versioned in GitHub and served over HTTPS with GitHub Pages. No build step, no servers, just code.",
     tags: ["HTML", "CSS", "JavaScript", "AWS", "Terraform"],
     liveUrl: "#top",
     repoUrl: "https://github.com/Alfie255/Portfolio",
