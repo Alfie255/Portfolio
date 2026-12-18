@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Alfie255 — projects, work, and things I'm building." />
+  <title>Alfie255 — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#top" class="nav-brand">&lt;Alfie255 /&gt;</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="hero-eyebrow">Hi, my name is</p>
+        <h1 class="hero-title">Alfie255<span class="accent">.</span></h1>
+        <h2 class="hero-subtitle">I build things for the web.</h2>
+        <p class="hero-blurb">
+          This is where I share the projects I'm building — the work I can talk
+          about, the experiments worth showing, and everything in between.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View my projects</a>
+          <a href="#contact" class="btn btn-ghost">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h3 class="section-title"><span class="accent">01.</span> About Me</h3>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm a developer who enjoys taking an idea from a blank file to
+              something real and deployed. I care about clean design, simple
+              architecture, and shipping things people can actually use.
+            </p>
+            <p>
+              Right now I'm focused on building and deploying projects end to
+              end — from code to cloud. This very site is one of those projects:
+              a static site served over HTTPS from AWS, provisioned entirely as
+              code.
+            </p>
+            <p>
+              When I'm not coding, I'm usually exploring new tools, reading up
+              on how things work under the hood, or planning the next build.
+            </p>
+          </div>
+          <ul class="about-facts">
+            <li><strong>Currently</strong> building &amp; shipping projects</li>
+            <li><strong>Focus</strong> Web development, cloud, automation</li>
+            <li><strong>Status</strong> Open to collaborations</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h3 class="section-title"><span class="accent">02.</span> Projects</h3>
+        <p class="section-lede">A selection of things I've built. Project list lives in <code>js/projects.js</code> — adding a new project is one edit.</p>
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h3 class="section-title"><span class="accent">03.</span> Skills &amp; Tools</h3>
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h4>Languages</h4>
+            <ul><li>JavaScript</li><li>HTML &amp; CSS</li><li>TypeScript</li><li>Python</li></ul>
+          </div>
+          <div class="skill-group">
+            <h4>Web</h4>
+            <ul><li>Responsive design</li><li>REST APIs</li><li>Git &amp; GitHub</li></ul>
+          </div>
+          <div class="skill-group">
+            <h4>Cloud &amp; Infra</h4>
+            <ul><li>AWS (S3, CloudFront)</li><li>Terraform</li><li>CI/CD</li></ul>
+          </div>
+          <div class="skill-group">
+            <h4>Practices</h4>
+            <ul><li>Infrastructure as code</li><li>Version control workflows</li><li>Accessibility basics</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container contact-inner">
+        <h3 class="section-title"><span class="accent">04.</span> Get In Touch</h3>
+        <p class="contact-lede">
+          Want to collaborate, ask about a project, or just say hello? My inbox
+          is always open.
+        </p>
+        <a href="mailto:hello@example.com" class="btn btn-primary btn-large">Say hello</a>
+        <ul class="contact-links">
+          <li><a href="https://github.com/Alfie255" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Alfie255. Built by hand, deployed with Terraform on AWS.</p>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
